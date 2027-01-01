@@ -39,3 +39,14 @@ A pipelined mixed-precision SIMD floating-point multiplier designed for commerci
 - fmul_MPU: backpressure
 <img width="1107" height="198" alt="5a86817dffcd50dbe068f9f5feb54525" src="https://github.com/user-attachments/assets/a0d63aed-70e6-4981-839c-341e19b374ef" />
 <img width="3205" height="1089" alt="fmul_mpu" src="https://github.com/user-attachments/assets/1490ec86-1ffd-4479-8426-9096d0655933" />
+
+- data_buffer:
+poly mode:
+<img width="720" height="221" alt="image" src="https://github.com/user-attachments/assets/fd5a0582-e894-4449-8c54-cd94a09ef82c" />
+
+div/sqrt mode:
+<img width="790" height="341" alt="image" src="https://github.com/user-attachments/assets/7527dcd5-b3eb-4942-b167-30c6019e7317" />
+<img width="1010" height="289" alt="image" src="https://github.com/user-attachments/assets/a7da1cf8-b4a2-45de-9787-a9bb05ed1bf6" />
+
+
+
