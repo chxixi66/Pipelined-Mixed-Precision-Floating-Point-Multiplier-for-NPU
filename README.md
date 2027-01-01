@@ -29,13 +29,13 @@ A pipelined mixed-precision SIMD floating-point multiplier designed for commerci
 ## Framework
 
 - fmul_VPU_orig: 7 modes
-![alt text](file:///c%3A/Users/24640/Documents/xwechat_files/wxid_haavlx7fwers12_f79f/temp/RWTemp/2027-01/9e20f478899dc29eb19741386f9343c8/7acdcbc188d13d1ba4aba81ed7929041.png)
-![alt text](file:///c%3A/Users/24640/Desktop/FMUL_NPU/fmul_vpu_orig/fmul_orig.png)
+<img width="525" height="272" alt="7acdcbc188d13d1ba4aba81ed7929041" src="https://github.com/user-attachments/assets/c53b23ac-df01-461e-9022-c8941760cb94" />
+<img width="1280" height="455" alt="fmul_orig" src="https://github.com/user-attachments/assets/febaec06-953f-4931-8ddf-5795a3153107" />
 
 - fmul_VPU: 9 modes
-![alt text](file:///c%3A/Users/24640/Documents/xwechat_files/wxid_haavlx7fwers12_f79f/temp/RWTemp/2027-01/9e20f478899dc29eb19741386f9343c8/6561f78cab6ffb93aafc063caf4c7488.png)
-![alt text](file:///c%3A/Users/24640/Desktop/FMUL_NPU/fmul_vpu/fmul_vpu.png)
+<img width="855" height="171" alt="6561f78cab6ffb93aafc063caf4c7488" src="https://github.com/user-attachments/assets/77438494-21e7-44bb-b50b-5ca7e906fcff" />
+<img width="3837" height="1108" alt="fmul_vpu" src="https://github.com/user-attachments/assets/93705dc0-1a06-4427-a0a9-835720c02f2f" />
 
 - fmul_MPU: backpressure
-![alt text](file:///c%3A/Users/24640/Documents/xwechat_files/wxid_haavlx7fwers12_f79f/temp/RWTemp/2027-01/9e20f478899dc29eb19741386f9343c8/5a86817dffcd50dbe068f9f5feb54525.png)
-![alt text](file:///c%3A/Users/24640/Desktop/FMUL_NPU/fmul_mpu/fmul_mpu.png)
+<img width="1107" height="198" alt="5a86817dffcd50dbe068f9f5feb54525" src="https://github.com/user-attachments/assets/a0d63aed-70e6-4981-839c-341e19b374ef" />
+<img width="3205" height="1089" alt="fmul_mpu" src="https://github.com/user-attachments/assets/1490ec86-1ffd-4479-8426-9096d0655933" />
